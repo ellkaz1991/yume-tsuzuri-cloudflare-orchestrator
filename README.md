@@ -10,9 +10,10 @@
 2. Cloudflareへログインします。Googleログインを選んでも構いません。
 3. 画面に従ってWorkerを配備し、完成した `workers.dev` のURLを開きます。
 4. 夢綴りの「設定 → バックグラウンド生成」で接続コードを発行します。
-5. Workerの画面に接続コードを貼り、「夢綴りと接続」を押します。
+5. Workerの画面に接続コードを貼り、「接続準備をする」を押します。
+6. 「夢綴りで接続を完了」を押します。自動で戻れない場合は、Workerの接続情報をコピーして夢綴りの設定欄へ貼り付けます。
 
-Cloudflare APIトークン、アカウントID、Windows PC、コマンド操作は不要です。接続専用の秘密鍵はWorker内で生成され、SQLite-backed Durable Objectに保存されます。ソースコードやGitHubリポジトリには秘密情報を含みません。
+Cloudflare APIトークン、アカウントID、Windows PC、コマンド操作は不要です。接続専用の秘密鍵は夢綴りとWorkerの間で安全に生成され、SQLite-backed Durable Objectに保存されます。ソースコードやGitHubリポジトリには秘密情報を含みません。
 
 ## 構成
 
